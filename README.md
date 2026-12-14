@@ -1,1 +1,1 @@
-# AmoryLNN.github.io
+# amorylnn.github.io
